@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/158myu8e_yme3.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"dashboardShell","children":[["$","section",null,{"className":"dashboardHeader","children":[["$","p",null,{"className":"eyebrow compact","children":"Dashboard"}],["$","h1",null,{"children":"Appointments"}],["$","p",null,{"children":"Manage booking requests, preferred dates, contact methods, and confirmation status."}]]}],["$","section",null,{"className":"dashboardGrid","children":["$","article",null,{"className":"dashboardCard","children":[["$","strong",null,{"children":"No appointments connected yet"}],["$","span",null,{"children":"Prepared for the Supabase `appointments` table and email confirmation workflow."}]]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JCYRfI-Paetrby-C4YhFe"}
+4:null

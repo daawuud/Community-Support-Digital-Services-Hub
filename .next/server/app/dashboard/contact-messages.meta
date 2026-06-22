@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/contact-messages/layout,_N_T_/dashboard/contact-messages/page,_N_T_/dashboard/contact-messages"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/dashboard/contact-messages/__PAGE__",
+    "/dashboard/contact-messages",
+    "/dashboard",
+    "/_index",
+    "/_head"
+  ]
+}

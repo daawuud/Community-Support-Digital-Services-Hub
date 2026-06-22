@@ -1,0 +1,18 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/blog/page": "/blog",
+  "/contact/page": "/contact",
+  "/dashboard/appointments/page": "/dashboard/appointments",
+  "/dashboard/blog-posts/page": "/dashboard/blog-posts",
+  "/dashboard/consultations/page": "/dashboard/consultations",
+  "/dashboard/contact-messages/page": "/dashboard/contact-messages",
+  "/dashboard/faqs/page": "/dashboard/faqs",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/resources/page": "/dashboard/resources",
+  "/dashboard/service-requests/page": "/dashboard/service-requests",
+  "/dashboard/services/page": "/dashboard/services",
+  "/dashboard/testimonials/page": "/dashboard/testimonials",
+  "/page": "/",
+  "/resources/page": "/resources"
+}

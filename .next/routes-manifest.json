@@ -1,0 +1,141 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/blog",
+      "regex": "^/blog(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/blog(?:/)?$"
+    },
+    {
+      "page": "/contact",
+      "regex": "^/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/contact(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/appointments",
+      "regex": "^/dashboard/appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/appointments(?:/)?$"
+    },
+    {
+      "page": "/dashboard/blog-posts",
+      "regex": "^/dashboard/blog\\-posts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/blog\\-posts(?:/)?$"
+    },
+    {
+      "page": "/dashboard/consultations",
+      "regex": "^/dashboard/consultations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/consultations(?:/)?$"
+    },
+    {
+      "page": "/dashboard/contact-messages",
+      "regex": "^/dashboard/contact\\-messages(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/contact\\-messages(?:/)?$"
+    },
+    {
+      "page": "/dashboard/faqs",
+      "regex": "^/dashboard/faqs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/faqs(?:/)?$"
+    },
+    {
+      "page": "/dashboard/resources",
+      "regex": "^/dashboard/resources(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/resources(?:/)?$"
+    },
+    {
+      "page": "/dashboard/service-requests",
+      "regex": "^/dashboard/service\\-requests(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/service\\-requests(?:/)?$"
+    },
+    {
+      "page": "/dashboard/services",
+      "regex": "^/dashboard/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/services(?:/)?$"
+    },
+    {
+      "page": "/dashboard/testimonials",
+      "regex": "^/dashboard/testimonials(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/testimonials(?:/)?$"
+    },
+    {
+      "page": "/resources",
+      "regex": "^/resources(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/resources(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
